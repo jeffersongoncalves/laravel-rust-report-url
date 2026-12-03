@@ -2,6 +2,10 @@
 
 # Laravel Rust Report URL
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-report-url?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-report-url/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-report-url/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-report-url/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-report-url?style=flat-square)](LICENSE.md)
+
 Expiring, signed download links for generated reports in [Laravel for Rust](https://laravel.com/rust). Store a file, hand out a link, and the link:
 
 - expires after a TTL;
