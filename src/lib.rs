@@ -334,8 +334,7 @@ impl<U: Authenticatable> ServiceProvider for ReportUrlServiceProvider<U> {
             laravel::url::temporary_signed_route(download::<U>, expires, uuid)
         });
         let prefix = app.config().section::<ReportUrlConfig>().prefix.clone();
-        app.migrations()
-            .add(laravel::db::migrations!("database/migrations"));
+        app.migrations().add(migrations());
         app.routing().web(move |route| {
             route
                 .get(
@@ -351,3 +350,5 @@ impl<U: Authenticatable> ServiceProvider for ReportUrlServiceProvider<U> {
             .daily();
     }
 }
+
+laravel::db::migrations!(fn migrations = "database/migrations");
