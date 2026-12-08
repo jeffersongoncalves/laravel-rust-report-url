@@ -22,7 +22,7 @@ Rust port of [jeffersongoncalves/laravel-report-url](https://github.com/jefferso
 
 ```toml
 [dependencies]
-laravel-rust-report-url = { git = "https://github.com/jeffersongoncalves/laravel-rust-report-url" }
+laravel-rust-report-url = "0.2"
 ```
 
 The crate enables `laravel-rust`'s `database` feature. Your app picks the driver (`database-sqlite`, `database-mysql` or `database-postgres`).
