@@ -1,5 +1,5 @@
 [package]
-name = "laravel-rust-report-url"
+name = "jeffersongoncalves-laravel-rust-report-url"
 version = "0.2.0"
 edition = "2024"
 rust-version = "1.99"
@@ -7,6 +7,9 @@ description = "Expiring, signed download links for generated reports in Laravel 
 license = "MIT"
 repository = "https://github.com/jeffersongoncalves/laravel-rust-report-url"
 keywords = ["laravel", "reports", "signed-url", "download"]
+
+[lib]
+name = "laravel_rust_report_url"
 
 [dependencies]
 laravel-rust = { version = "0.2.0", default-features = false, features = ["database"] }
